@@ -1,0 +1,87 @@
+There are currently two options for installing Maru on your device.
+
+## Option 1: Easy installers
+
+The easy installers are a great choice if you aren’t familiar with custom ROMs and just want Maru on your device without having to go through the hassle of installing a custom recovery. The installers also come with a quick uninstall script so you can get back to a stock system in no time. Basically, if you don't know much about installing custom software on your phone and want something really easy, use this approach!
+
+Pros: All you need to do is run a script and follow along. The installer is capable of unlocking your bootloader and flashing Maru in a few steps.
+
+Cons: You need to do manual back-ups of your important data. You can't keep complete backups if you use a custom recovery like TWRP.
+
+### Mac
+
+Navigate to the unzipped installer folder, right-click (Control + click) "install",
+and select Open.
+
+*Tip: Depending on your security settings, you may get a dialog that says
+"install is from an unidentified developer. Are you sure you want to open it?".
+Please select Open. See https://support.apple.com/kb/PH21769?locale=en_US for
+more details. We promise we're not malware :)*
+
+### Linux
+
+Open a terminal, cd to the unzipped installer, and run the `install.sh` script with:
+
+    $ ./install.sh
+
+### Windows
+
+First, install the Google USB Driver to communicate with Nexus devices:
+
+0.  Enable USB Debugging on your device (see HOW TO ENABLE USB DEBUGGING below)
+
+0.  Download the driver from http://developer.android.com/sdk/win-usb.html
+
+0.  Install the driver following the instructions on
+    http://developer.android.com/tools/extras/oem-usb.html#InstallingDriver
+
+    NOTE: Step 3 for Windows 7 says "Select 'Devices' in the left pane". If you
+    don't see 'Devices', look instead for 'Device Manager'.
+
+Then navigate to the unzipped installer folder and double-click "install".
+
+*Tip: We have found that installing the Google USB Driver can be very confusing.
+You may need to select the driver for your device multiple times before
+Windows finally installs it correctly. You may also need to wait while Windows
+installs the driver a second time after your device boots into recovery mode.*
+
+## Option 2: Update zip
+
+The update zip lets you flash Maru with a custom recovery just like any other Android ROM. That means you can keep custom recovery back-ups and use Maru as a secondary in MultiROM!
+
+Pros: Keep your backups, works with TWRP and MultiROM
+
+Cons: Terminal commands and manual steps
+
+Prerequisites: `adb` binary in your PATH and TWRP installed
+
+First, push the Maru update zip to your device's sdcard:
+
+Open up a terminal (Linux or Mac) or Command Prompt (Windows) and run the following:
+
+    $ adb push -p <maru update filename>.zip /sdcard/
+    $ adb reboot recovery
+
+You will now be in TWRP recovery. 
+
+*Tip: This is a good time to make a complete back-up before proceeding: "Backup" > "Swipe to Backup".*
+
+When you are ready to install Maru, do the following:
+
+0. Tap "Install"
+
+0. Tap the Maru update zip you pushed earlier (you may need to scroll down)
+
+0. Swipe right to confirm flash of Maru
+
+0. Hit back till you are at the main screen, then "Wipe"
+
+0. Swipe right to Factory Reset (this will still keep your back-ups on your sdcard)
+
+0. Tap "Reboot System"
+
+*Tip: You may be asked to install SuperSU to root your device. If you know what rooting your
+device means and want to have it rooted then go ahead. Otherwise, it's best to tap
+"Do Not Install".*
+
+Regardless of your installation method, the first boot will take 2-3 minutes so please be patient.
