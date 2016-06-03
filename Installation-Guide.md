@@ -8,6 +8,8 @@ Pros: All you need to do is run a script and follow along. The installer is capa
 
 Cons: You need to do manual back-ups of your important data. You can't keep complete backups if you use a custom recovery like TWRP.
 
+**WARNING**: Installing Maru will wipe all of your personal data so please back up anything important first!
+
 ### Mac
 
 Navigate to the unzipped installer folder, right-click (Control + click) "install",
