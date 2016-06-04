@@ -20,4 +20,4 @@ This is the canonical hardware platform for Maru OS development!
 
 #### Maintainer(s)
 
-pdsouza
+[pdsouza](https://github.com/pdsouza)
