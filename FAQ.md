@@ -1,0 +1,44 @@
+#### Is Maru an app or does it replace my current Android OS?
+
+Maru is firmware for your device, so yes, it will replace your existing Android OS. It’s a bit more complicated to install than an app. Your device will need to factory reset so please back-up any personal data beforehand!
+
+#### Which devices are officially supported?
+
+Only the Nexus 5 at the moment. Both D820 and D821 models with 16GB or 32GB storage are supported.
+
+#### Do you plan to support any other devices?
+
+Yeah! Nexus devices will be given first priority. Non-Nexus devices will be primarily community-driven ports off of the open source project.
+
+Keep in mind that Maru currently requires hardware HDMI support via either [SlimPort](http://us.slimportconnect.com/slimport-supported-devices/) or [MHL](http://www.mhltech.org/devices.aspx) for displaying the desktop, so devices that do not support these standards will have to wait until Maru offers a workaround.
+
+#### Which cable should I use to connect my Nexus 5 to an HDMI screen?
+
+We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable](http://www.amazon.com/gp/product/B00HFYLR4M/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00HFYLR4M&linkCode=as2&tag=mo01cd-20&linkId=ABZV5LCAP2VW42KC)*. It’s important that the cable offers a dongle for charging your device simultaneously since desktop workloads are more taxing on your device’s battery.
+
+#### Can I charge my device while plugged in to a monitor?
+
+Yes! We highly encourage you to keep your device charged when using Maru Desktop as your battery usage will increase. Make sure you use a Slimport cable with a USB charging dongle. We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable](http://www.amazon.com/gp/product/B00HFYLR4M/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00HFYLR4M&linkCode=as2&tag=mo01cd-20&linkId=ABZV5LCAP2VW42KC)*.
+
+#### Which bluetooth keyboard/mouse should I use with Maru?
+
+Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
+
+#### What is the default sudo password in Maru Desktop?
+
+maru
+
+#### Is Maru open source?
+
+Maru is in the process of being open sourced. See [this blog post](http://blog.maruos.com/2016/02/11/maru-is-open-source/) for some context.
+
+#### The outer edges of Maru Desktop do not show up on my TV...how can I fix it?
+
+For historical reasons, TVs frequently use something called overscan that can cause the outer edge of a video source to appear cut-off. Try changing your TV's overscan settings until you see the entire desktop UI.
+
+#### How can I verify that my Maru OS image hasn't been corrupted or tampered with?
+
+Please use [my PGP public key](https://gist.github.com/pdsouza/27dae49b3cbb03179ca24a6e05bfd66e) to verify the `*-checksums.asc` file and compare the included SHA-1 hashes with your download.
+
+---
+\**These are Amazon affiliate links. If you would like to support The Maru OS Project, please use them when purchasing accessories.*
