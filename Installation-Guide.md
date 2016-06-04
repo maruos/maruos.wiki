@@ -1,4 +1,14 @@
-There are currently two options for installing Maru on your device.
+### Warning
+
+Before deciding to install the Maru beta on your device, please be aware of the following:
+
+**Installing Maru will wipe all of your personal data so please back up anything important!**
+
+You can back up important stuff like photos/videos/text messages/call logs somewhere off of your device, like your PC or the cloud. There are several apps available from the Play store that can help you with this--just search "backup".
+
+If you use a custom recovery that supports backups like TWRP, make sure to take a complete device backup before installing Maru using the update zip.
+
+**DISCLAIMER**: The Maru OS Project authors will not be held responsible for any loss of data or damage to your device. Keep in mind that installing aftermarket firmware may void your device's warranty.
 
 ## Option 1: Easy installers
 
