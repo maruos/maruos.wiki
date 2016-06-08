@@ -69,7 +69,7 @@ Pros: Keep your backups, works with TWRP and MultiROM
 
 Cons: Terminal commands and manual steps
 
-Prerequisites: `adb` binary in your PATH and TWRP installed
+Prerequisites: `adb` binary in your PATH and [[TWRP installed|TWRP]]
 
 First, push the Maru update zip to your device's sdcard:
 
