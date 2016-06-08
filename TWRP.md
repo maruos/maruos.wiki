@@ -35,7 +35,7 @@
         $ fastboot flash recovery <twrp filename>.img
 
 5.  Use the `Volume Up` button on your device to cycle through the bootloader options
-    to "Recovery mode" and hit the <Power> button to boot into TWRP recovery
+    to "Recovery mode" and hit the `Power` button to boot into TWRP recovery
 
 6. Swipe right to let TWRP modify the system partition (this lets TWRP avoid being overwritten by the stock recovery when you reboot)
 
