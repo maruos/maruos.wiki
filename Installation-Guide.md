@@ -8,6 +8,10 @@ You can back up important stuff like photos/videos/text messages/call logs somew
 
 If you use a custom recovery that supports backups like TWRP, make sure to take a complete device backup before installing Maru using the update zip.
 
+**Ensure you use the correct installer for your device!**
+
+Right now, Maru only offers builds for the Nexus 5 (codename: hammerhead). Please do not try to run the hammerhead installers on other devices!
+
 **DISCLAIMER**: The Maru OS Project authors will not be held responsible for any loss of data or damage to your device. Keep in mind that installing aftermarket firmware may void your device's warranty.
 
 ## Option 1: Easy installers
