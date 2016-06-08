@@ -2,6 +2,8 @@
 
 # Installing TWRP
 
+There are many ways to install TWRP, but here's one that works well.
+
 1.  Download TWRP (we have tested v3.0.0.0) for your device, here's the link for hammerhead:
 
     https://dl.twrp.me/hammerhead/
