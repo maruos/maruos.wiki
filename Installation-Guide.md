@@ -44,7 +44,7 @@ Open a terminal, cd to the unzipped installer, and run the `install.sh` script w
 
 First, install the Google USB Driver to communicate with Nexus devices:
 
-0.  Enable USB Debugging on your device (see HOW TO ENABLE USB DEBUGGING below)
+0.  [[Enable USB Debugging|USB-Debugging]] on your device
 
 0.  Download the driver from http://developer.android.com/sdk/win-usb.html
 
