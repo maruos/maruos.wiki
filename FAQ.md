@@ -24,6 +24,10 @@ Yes! We highly encourage you to keep your device charged when using Maru Desktop
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
 
+#### What is Maru Desktop based on?
+
+Debian 8 Jessie and XFCE.
+
 #### What is the default sudo password in Maru Desktop?
 
 maru
