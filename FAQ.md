@@ -26,7 +26,7 @@ Any Android-compatible bluetooth keyboard or mouse should work with Maru, but yo
 
 #### What is Maru Desktop based on?
 
-Debian 8 Jessie and XFCE.
+Debian 8 Jessie and Xfce.
 
 #### What is the default sudo password in Maru Desktop?
 
