@@ -20,6 +20,10 @@ We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable
 
 Yes! We highly encourage you to keep your device charged when using Maru Desktop as your battery usage will increase. Make sure you use a Slimport cable with a USB charging dongle. We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable](http://www.amazon.com/gp/product/B00HFYLR4M/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00HFYLR4M&linkCode=as2&tag=mo01cd-20&linkId=ABZV5LCAP2VW42KC)*.
 
+#### How do I prevent my HDMI display from blanking every time my device sleeps?
+
+Make sure that your device is connected to power so that it enters Daydream mode when your screen times out--this will keep your HDMI display powered on while the device displays a clock screensaver. See [[above|FAQ#can-i-charge-my-device-while-plugged-in-to-a-monitor]].
+
 #### Which bluetooth keyboard/mouse should I use with Maru?
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
