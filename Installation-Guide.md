@@ -101,3 +101,7 @@ device means and want to have it rooted then go ahead. Otherwise, it's best to t
 "Do Not Install".*
 
 Regardless of your installation method, the first boot will take 2-3 minutes so please be patient.
+
+## Community Guides
+
+* [Maru OS e Instalación de Google Apps (Spanish)](http://www.elsate.com/viewtopic.php?t=1015)
