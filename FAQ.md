@@ -28,6 +28,10 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
 
+#### I encrypted my device and now Maru Desktop fails to start! What's going on?
+
+There is a known issue ([#17](https://github.com/maruos/maruos/issues/17)) with starting up Maru Desktop while encryption is enabled. Please disable encryption if you would like to still use desktop mode until this is fixed.
+
 #### What is Maru Desktop based on?
 
 Debian 8 Jessie and Xfce.
