@@ -6,8 +6,6 @@ Got a bug that a dev can't reproduce? No problem, you can easily send a bug repo
 
 Prerequisite: a working email client app on your device, e.g. the default Email app, Gmail, etc.
 
-Try to take this bug report as quivkly
-
 1. Go to `Settings > Developer options` (see
 2. Tap on "Take bug report" and tap "REPORT" on the confirmation dialog
 3. Wait a few minutes while the system gathers all logs...
