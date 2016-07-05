@@ -48,6 +48,10 @@ Maru is in the process of being open sourced. See [this blog post](http://blog.m
 
 For historical reasons, TVs frequently use something called overscan that can cause the outer edge of a video source to appear cut-off. Try changing your TV's overscan settings until you see the entire desktop UI.
 
+#### How can I get access to the Play store on Maru OS?
+
+Maru OS does not include the Play store out of the box. If you would like to restore access to the Play store, please see [this forum guide](https://groups.google.com/d/msg/maru-os/S8PUEqqK10M/NMI9LFUyAQAJ).
+
 #### How can I verify that my Maru OS image hasn't been corrupted or tampered with?
 
 Please use [my PGP public key](https://gist.github.com/pdsouza/27dae49b3cbb03179ca24a6e05bfd66e) to verify the `*-checksums.asc` file and compare the included SHA-1 hashes with your download.
