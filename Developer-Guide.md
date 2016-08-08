@@ -1,0 +1,166 @@
+Interested in building Maru OS yourself or contributing to the project? This guide will walk you through setting up a development environment, building your very own Maru OS image, and installing it on your device!
+
+## Setting up Your Environment
+
+There are two ways to get your dev environment up and running.
+
+### Docker setup (recommended)
+
+It is highly recommended to use [Docker](https://github.com/docker/docker) for Maru OS development! With Docker, you can guarantee that your build environment is set up the exact same way as the official build machines. It's also really easy to update your environment as dependencies change.
+
+First, install Docker on your machine via the [official instructions](https://docs.docker.com/engine/installation/linux/).
+
+Then just pull down the developer image:
+
+    $ docker pull pdsouza/maruos-devbox
+
+To run the image and enter the default "dev" account:
+
+    $ docker run --privileged -it pdsouza/maruos-devbox
+
+*Tip: The default "dev" user has password-less access to sudo.*
+
+One more thing: it's a good idea to use a [data volume](https://docs.docker.com/engine/tutorials/dockervolumes/) to mount a host directory that you will use as your main workspace. This will let you persist your workspace even if you end up deleting your container, as well as share the workspace between other containers.
+
+To mount your host workspace directory $WORKSPACE into the container, use the `-v` flag:
+
+    $ docker run --privileged -it -v ~/path/to/$WORKSPACE:/var/maru pdsouza/maruos-devbox
+
+This will mount the host workspace into `/var/maru`, but you can specify any path you like.
+
+### Traditional setup
+
+If you'd rather not use docker, you can still set up your environment the old-school way. 
+
+Just take a look at the latest [Dockerfile](https://github.com/pdsouza/maruos-docker/blob/master/Dockerfile) that defines the official image and install these packages manually. 
+
+*Tip: In-house builds of Maru OS use 64-bit Ubuntu 14.04, but most modern 64-bit Linux distributions should work. If you aren't using Ubuntu, you may need to find the corresponding packages for your distribution.*
+
+### Configure USB access
+
+Whether you are using Docker or not, you will need to configure USB access on your host to flash your builds:
+
+    $ wget -S -O - http://source.android.com/source/51-android.rules | sed "s/<username>/$USER/" | sudo tee >/dev/null /etc/udev/rules.d/51-android.rules; sudo udevadm control --reload-rules
+
+See "Configuring USB Access" in the [AOSP docs](https://source.android.com/source/initializing.html#setting-up-a-linux-build-environment) for more info.
+
+## Getting the Code
+
+Maru OS uses Repo, just like AOSP, to manage all the project code. Repo makes it easy to work on projects with several Git repositories.
+
+### Set up Repo
+
+Before you can install the Repo client, ensure you have a `/bin` folder in your `PATH`. The AOSP docs suggest creating this folder in your home directory: 
+
+    $ mkdir ~/bin
+    $ PATH=~/bin:$PATH
+
+Then download the repo client:
+
+    $ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+    $ chmod a+x ~/bin/repo
+
+Great, you've got Repo!
+
+### Sync the code
+
+If you don't already have a workspace ready, create and enter a workspace directory where you'll store the project code:
+
+    $ mkdir $WORKSPACE
+    $ cd $WORKSPACE
+
+...and sync the code into your workspace:
+
+    $ repo init -u https://github.com/maruos/manifest -b master
+    $ repo sync
+
+*Tip: `repo sync` can take a LONG time. Your first sync will download 50GB+ of sources!*
+
+## Building
+
+Maru OS hooks into the AOSP build system for the majority of the build process.
+
+### Build the desktop image
+
+*Tip: You can just download the latest prebuilt image from [here](https://github.com/maruos/blueprints/releases) if you don't want to build the desktop image yourself. It can take up to 30 minutes for the build to finish.*
+
+The one exception to the AOSP build system is the build process for the desktop image.
+
+    $ cd vendor/maruos/blueprints
+    $ ./build.sh -b debian -n jessie
+
+*Tip: You may need to run the last `./build.sh` script with sudo if you are using docker.*
+
+After half-an-hour or so, you should have the final desktop image under `out/`. It will look like `maru-v0.x-jessie-rootfs-$SHA1.tar.gz`.
+
+Copy the final image over to `vendor/maruos/prebuilts`, where the AOSP build system will pick it up in the next step:
+
+    $ cp out/maru-* ../prebuilts/desktop-rootfs.tar.gz
+
+The desktop image will be cached under `vendor/maruos/prebuilts` from here on out so you won't need to build it often. Just remember to generate a new image whenever [maruos/blueprints](https://github.com/maruos/blueprints) has significant changes to make sure your desktop is up-to-date.
+
+### Build the device image
+
+#### Get the device binaries
+
+There are usually proprietary binary drivers ("blobs") you'll need to download to get some of your device hardware to properly function. These are not available as part of the AOSP project, so you will need to obtain them from friendly hardware manufacturers.
+
+For Nexus devices, you can download the blobs straight from the [Nexus Binaries page](https://developers.google.com/android/nexus/drivers). Make sure to select the right binaries for your device and build version! 
+
+For example, let's say you want to build Maru OS v0.2.3 for Nexus 5 (hammerhead). v0.2.3 is based on android-5.1.1_r14 (LMY48M), so you would download the [hammerhead LMY48M binaries](https://developers.google.com/android/nexus/drivers#hammerheadlmy48m).
+
+*Tip: To find the right binary version to select, check the manifest file that you used to sync your workspace. You can find the AOSP tag that Maru OS is based on in the manifest's [default.xml](https://github.com/maruos/manifest/blob/master/default.xml#L10). You can correlate this to the build code listed on the Nexus Binaries page [here](https://source.android.com/source/build-numbers.html).*
+
+Uncompress each of the binary tars and run them (they are self-extracting scripts) from the root of your $WORKSPACE, making sure you read and agree to the license terms:
+
+    $ for f in *.tgz ; do tar xzf "$f" ; done
+    $ for f in extract-*.sh ; do ./"$f" ; done
+
+You will now have the blobs under `vendor/`.
+
+#### Configure the build system
+
+You'll need to source some environment variables to initialize the build system. From the top of your $WORKSPACE:
+
+    $ . build/envsetup.sh
+
+List the device build configurations with:
+
+    $ lunch
+
+Then select the device you'd like to build. Any of the devices with the prefix `maru_` are supported by Maru OS. For instance, select `maru_hammerhead-userdebug` for a developer build for Nexus 5 (hammerhead).
+
+#### Now build!
+
+    $ make -jX
+
+...where X is the number of CPU cores on your dev machine.
+
+*Tip: This build can take a long time. Set up [ccache](https://source.android.com/source/initializing.html#optimizing-a-build-environment) to speed things up.*
+
+## Flashing Builds
+
+Connect your device to your machine over USB, and reboot your device into the bootloader:
+
+    $ adb reboot bootloader
+
+...and flash your build:
+
+    $ fastboot -w flashall
+
+*Tip: You may need to [unlock your bootloader](https://source.android.com/source/running.html#unlocking-the-bootloader) if this is the first time you are flashing custom software.*
+
+### Flashing with Docker
+
+If you are using Docker, there is a limitation with USB access within the container, so you'll need to flash your build from your real host. 
+
+The easiest way to do that is to set the `ANDROID_PRODUCT_OUT` environment variable to the host path of your $WORKSPACE's product out directory (you mounted your workspace as a volume right?) and then run the flashing commands above from your host. Here's an example for hammerhead:
+
+    $ adb reboot bootloader
+    $ ANDROID_PRODUCT_OUT=~/path/to/$WORKSPACE/out/target/product/hammerhead fastboot -w flashall
+
+*Tip: Since you are running these commands outside your dev container, you will need to install `adb` and `fastboot` on your host. You can quickly install these on Ubuntu/Debian with `sudo apt-get install android-tools-adb android-tools-fastboot`.*
+
+## References / Further Reading
+* [AOSP build docs](https://source.android.com/source/requirements.html)
+* [[Kernel]]
