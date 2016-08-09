@@ -42,7 +42,7 @@ maru
 
 #### Is Maru open source?
 
-Maru is in the process of being open sourced. See [this blog post](http://blog.maruos.com/2016/02/11/maru-is-open-source/) for some context.
+Yes! Maru has been open-sourced under The Maru OS Project. If you're interested in poking around, check out the [[Developer Guide]].
 
 #### The outer edges of Maru Desktop do not show up on my TV...how can I fix it?
 
