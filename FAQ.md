@@ -28,6 +28,10 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
 
+#### How much extra space will Maru use on my device relative to standard Android?
+
+Maru uses about 2GB more space than stock AOSP out of the box. However, this number is likely smaller if measured relative to your device's factory image (typically filled with pre-installed apps) since Maru ships only the bare minimum set of Android apps.
+
 #### I encrypted my device and now Maru Desktop fails to start! What's going on?
 
 There is a known issue ([#17](https://github.com/maruos/maruos/issues/17)) with starting up Maru Desktop while encryption is enabled. Please disable encryption if you would like to still use desktop mode until this is fixed.
