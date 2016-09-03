@@ -28,6 +28,12 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
 
+#### Which apps are included in Maru OS out of the box?
+
+The following Android apps are included for a minimal smartphone environment: Browser, Calculator, Calendar, Camera, Clock, Contacts, Downloads, Email, Gallery, Music, Phone, Messaging, Settings. You can install the Play Store to add more apps as needed.
+
+The desktop ships with essential productivity tools like LibreOffice (sheets, docs, presentation), Terminal, Iceweasel (based on Firefox), and more. You can use `apt-get` on the desktop to install more apps.
+
 #### How much extra space will Maru use on my device relative to standard Android?
 
 Maru uses about 2GB more space than stock AOSP out of the box. However, this number is likely smaller if measured relative to your device's factory image (typically filled with pre-installed apps) since Maru ships only the bare minimum set of Android apps.
