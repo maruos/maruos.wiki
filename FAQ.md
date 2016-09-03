@@ -34,6 +34,8 @@ The following Android apps are included for a minimal smartphone environment: Br
 
 The desktop ships with essential productivity tools like LibreOffice (sheets, docs, presentation), Terminal, Iceweasel (based on Firefox), and more. You can use `apt-get` on the desktop to install more apps.
 
+Please note that the set of default apps may change for new versions of Maru OS.
+
 #### How much extra space will Maru use on my device relative to standard Android?
 
 Maru uses about 2GB more space than stock AOSP out of the box. However, this number is likely smaller if measured relative to your device's factory image (typically filled with pre-installed apps) since Maru ships only the bare minimum set of Android apps.
