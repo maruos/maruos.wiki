@@ -13,3 +13,4 @@
 * Read the [contributing guidelines](https://github.com/maruos/maruos/blob/master/CONTRIBUTING.md)
 * Build your own version of Maru OS with the [[Developer-Guide]]
 * Build your own [[Kernel]]
+* Get started on a port with the [[Porting-Guide]]
