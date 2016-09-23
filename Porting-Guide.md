@@ -1,0 +1,11 @@
+Interesting in porting Maru OS to a new device? This guide will help walk you through the basic flow.
+
+**This is a work in progress!**
+
+## First Steps
+
+* Read the [[Developer-Guide]] to get familiar with the build process.
+* Announce your desired port on @chevdroid's [device port thread](https://groups.google.com/forum/#!topic/maru-os-dev/YufKu3w2xkQ). Make sure to check if anyone else has already signed up for your device so you can share knowledge and work together. @chevdroid will add you to the list with your device so everyone knows who's working on what.
+* Create a porting thread for your device where you can ask questions during the porting process and share knowledge. See the threads for the [Nexus 7](https://groups.google.com/forum/#!topic/maru-os-dev/zdT_qHydRXA) and [Xperia Z3 Compact](https://groups.google.com/forum/#!topic/maru-os-dev/tjJvMHP-_OI) as examples.
+
+
