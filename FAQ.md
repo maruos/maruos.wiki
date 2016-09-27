@@ -26,7 +26,7 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 #### Which bluetooth keyboard/mouse should I use with Maru?
 
-Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported hardware [here](http://maruos.com/#/hardware).
+Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported accessories [here](http://maruos.com/#/hardware). You can also find an unofficial list of accessories that have been tested by users [here](https://groups.google.com/forum/#!topic/maru-os/KucsM6gVUL4).
 
 #### Which apps are included in Maru OS out of the box?
 
