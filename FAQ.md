@@ -66,7 +66,7 @@ Maru OS does not include the Play store out of the box. If you would like to res
 
 #### How can I verify that my Maru OS image hasn't been corrupted or tampered with?
 
-Please use [my PGP public key](https://gist.github.com/pdsouza/27dae49b3cbb03179ca24a6e05bfd66e) to verify the `*-checksums.asc` file and compare the included SHA-1 hashes with your download.
+Please use [my PGP public key](https://gist.github.com/pdsouza/27dae49b3cbb03179ca24a6e05bfd66e) to verify the checksums `asc` file included with the release and compare the hashes with your download.
 
 ---
 \**These are Amazon affiliate links. If you would like to support The Maru OS Project, please use them when purchasing accessories.*
