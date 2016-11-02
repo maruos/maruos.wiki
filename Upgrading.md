@@ -40,6 +40,6 @@ A few minutes after reboot, Maru will sync up the new desktop image, and you can
 
 #### Gapps
 
-If you have gapps installed, you will need to re-install them after the upgrade. All of your apps will still be there, but the Play store will freak out and disappear.
+If you have gapps installed, you will need to re-install them after the upgrade. All of your apps (and their data) will still be there, but the Play store will freak out and disappear.
 
 Just go ahead and flash the gapps zip again, add your Google account when requested, and everything will work fine.
