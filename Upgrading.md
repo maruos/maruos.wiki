@@ -14,6 +14,8 @@ If you have important data on your device that you would like to keep, you can f
 
 Follow the normal [[update zip installation|Installation-Guide#option-2-update-zip]], **but skip the factory reset**!
 
+Make sure you also read any Upgrade Notices in the release [changelog](https://github.com/maruos/maruos/blob/master/CHANGELOG.md) that will point out version-specific upgrade issues and workarounds.
+
 ### Known Issues with Option 2
 
 #### Desktop updates ([#1](https://github.com/maruos/maruos/issues/1))
