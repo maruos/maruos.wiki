@@ -48,7 +48,7 @@ Next, let the kernel know which architecture you plan to build. This is "arm" fo
 
 Ok, here is where things get different from the standard AOSP kernel build.
 
-Maru relies on the Linux kernel's cgroup and namespace support for providing clean isolation via containers. You need to enable the following minimum options, in addition to the standard AOSP ones, to get Maru to fully work:
+Maru relies on the Linux kernel's cgroup and namespace support for providing clean isolation via containers. You need to enable the following minimum options in your device's defconfig, in addition to the standard AOSP ones, to get Maru to fully work:
 
 ```
 CONFIG_CGROUP_DEVICE=y
@@ -56,10 +56,6 @@ CONFIG_CPUSETS=y
 CONFIG_DEVTMPFS=y
 CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
 CONFIG_NAMESPACES=y
-CONFIG_UTS_NS=y
-CONFIG_IPC_NS=y
-CONFIG_USER_NS=y
-CONFIG_PID_NS=y
 ```
 Since Maru has already been ported to hammerhead, this config has already been created for you. Just tell the kernel's make system to use `maru-hammerhead_defconfig`:
 
