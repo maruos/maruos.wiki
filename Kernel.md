@@ -12,15 +12,17 @@ In general, the kernel sources for Nexus devices can be found in the [AOSP's tab
 
 hammerhead runs on a Qualcomm Snapdragon 800 (MSM8974 part number), so we need to grab the "msm" kernel.
 
-Instead of grabbing the stock repository though, we will use Maru's own repository, which is identical with the exception of containing Maru's  kernel configuration and some general tidying up of unused branches.
+Instead of grabbing the stock repository though, we will use Maru's own repository, which is identical with the exception of containing Maru's kernel configuration and some general tidying up of unused branches.
 
     $ git clone https://github.com/maruos/android_kernel_msm.git
 
-Right now, the latest version of Maru is based on Android 5.1.1 so we will checkout the `hammerhead-3.4-lollipop-mr1.1` branch. Note that this happens to be the default branch right now, but here's how to do if your device's branch is not the default.
+To build a kernel for Maru v0.3, which is based on Android 6.0.1, we will checkout the `hammerhead-3.4-marshmallow-mr3` branch.
 
-*Tip: You can easily find the appropriate branch name for a device by appending the codename, kernel version, and translated Android version. "hammerhead" is the codename, "3.4" is the kernel version, and "lollipop-mr1.1" just means Android 5.x.y ("lollipop") minor revision 1.1 ("mr1.1").*
+*Tip: These branches are based on upstream AOSP branches and have the same naming scheme. You can easily find the appropriate branch name for a device by appending the codename, kernel version, and translated Android version. "hammerhead" is the codename, "3.4" is the kernel version, and "marshmallow-mr3" refers to Android 6.x.y ("marshmallow")*
 
-    $ git checkout hammerhead-3.4-lollipop-mr1.1
+    $ git checkout hammerhead-3.4-marshmallow-mr3
+
+If you are building for master, use the kernel repository's default branch.
 
 ### Get the right toolchain
 
