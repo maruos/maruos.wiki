@@ -28,6 +28,10 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported accessories [here](http://maruos.com/#/hardware). You can also find an unofficial list of accessories that have been tested by users [here](https://groups.google.com/forum/#!topic/maru-os/KucsM6gVUL4).
 
+#### My cursor seems to be lagging on Maru Desktop?
+
+The very first time you pair up a bluetooth mouse you may see the cursor start to lag. Just toggle Bluetooth off and on again in your device's Settings app to restore smooth cursor movement (you only have to do this the very first time you pair a new mouse). This issue appears to plague most Nexus devices. 
+
 #### Which apps are included in Maru OS out of the box?
 
 The following Android apps are included for a minimal smartphone environment: Browser, Calculator, Calendar, Camera, Clock, Contacts, Downloads, Email, Gallery, Music, Phone, Messaging, Settings. You can install the Play Store to add more apps as needed.
