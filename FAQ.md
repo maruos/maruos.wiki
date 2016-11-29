@@ -12,13 +12,13 @@ Yeah! Nexus devices will be given first priority. Non-Nexus devices will be prim
 
 Keep in mind that Maru currently requires hardware HDMI support via either [SlimPort](http://us.slimportconnect.com/slimport-supported-devices/) or [MHL](http://www.mhltech.org/devices.aspx) for displaying the desktop, so devices that do not support these standards will have to wait until Maru offers a workaround.
 
-#### Which cable should I use to connect my Nexus 5 to an HDMI screen?
+#### Which cable/adapter should I use to connect my Nexus 5 to an HDMI screen?
 
-We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable](http://www.amazon.com/gp/product/B00HFYLR4M/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00HFYLR4M&linkCode=as2&tag=mo01cd-20&linkId=ABZV5LCAP2VW42KC)*. It’s important that the cable offers a dongle for charging your device simultaneously since desktop workloads are more taxing on your device’s battery.
+You will need a SlimPort USB-to-HDMI cable with a USB charging dongle. You can find a list of officially supported adapters [here](http://maruos.com/#/accessories). It’s important that the adapter offers a dongle for charging your device simultaneously since desktop workloads are more taxing on your device’s battery.
 
 #### Can I charge my device while plugged in to a monitor?
 
-Yes! We highly encourage you to keep your device charged when using Maru Desktop as your battery usage will increase. Make sure you use a Slimport cable with a USB charging dongle. We officially support the [Cable Matters Micro USB SlimPort to HDMI 6 Foot Cable](http://www.amazon.com/gp/product/B00HFYLR4M/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00HFYLR4M&linkCode=as2&tag=mo01cd-20&linkId=ABZV5LCAP2VW42KC)*.
+Yes! We highly encourage you to keep your device charged when using Maru Desktop as your battery usage will increase. Make sure you use an adapter with a USB charging dongle. You can find a list of officially supported adapters [here](http://maruos.com/#/accessories).
 
 #### How do I prevent my HDMI display from blanking every time my device sleeps?
 
@@ -26,7 +26,7 @@ Make sure that your device is connected to power so that it enters Daydream mode
 
 #### Which bluetooth keyboard/mouse should I use with Maru?
 
-Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported accessories [here](http://maruos.com/#/hardware). You can also find an unofficial list of accessories that have been tested by users [here](https://groups.google.com/forum/#!topic/maru-os/KucsM6gVUL4).
+Any Android-compatible bluetooth keyboard or mouse should work with Maru, but you can find a list of our officially supported accessories [here](http://maruos.com/#/accessories). You can also find an unofficial list of accessories that have been tested by users [here](https://groups.google.com/forum/#!topic/maru-os/KucsM6gVUL4).
 
 #### My cursor seems to be lagging on Maru Desktop?
 
@@ -71,6 +71,3 @@ Maru OS does not include the Play store out of the box. If you would like to res
 #### How can I verify that my Maru OS image hasn't been corrupted or tampered with?
 
 Please use [my PGP public key](https://gist.github.com/pdsouza/27dae49b3cbb03179ca24a6e05bfd66e) to verify the checksums `asc` file included with the release and compare the hashes with your download.
-
----
-\**These are Amazon affiliate links. If you would like to support The Maru OS Project, please use them when purchasing accessories.*
