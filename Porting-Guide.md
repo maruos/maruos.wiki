@@ -14,7 +14,7 @@ Interesting in porting Maru OS to a new device? This guide will help walk you th
 
 ## Known Porting Issues
 
-### Container login failures with newer kernels
+### Container login failures
 
 Kernels before 3.15, especially 3.10, cause PAM errors that prevent user authentication in secondary namespaces--even with correct credentials! This is known to affect the Nexus 5X and Nexus 6P. Note that this *does not* affect the 3.4 kernel for the Nexus 5 or Nexus 7.
 
