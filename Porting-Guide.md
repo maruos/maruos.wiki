@@ -12,4 +12,25 @@ Interesting in porting Maru OS to a new device? This guide will help walk you th
   * [Nexus 6P](https://groups.google.com/forum/#!topic/maru-os-dev/3KxiW2ZVlQU)
   * [Xperia Z3 Compact](https://groups.google.com/forum/#!topic/maru-os-dev/tjJvMHP-_OI)
 
+## Known Porting Issues
 
+### Container login failures with newer kernels
+
+Kernels before 3.15, especially 3.10, cause PAM errors that prevent user authentication in secondary namespaces--even with correct credentials! This is known to affect the Nexus 5X and Nexus 6P. Note that this *does not* affect the 3.4 kernel for the Nexus 5 or Nexus 7.
+
+**Fix**: apply this backported 3.15 kernel patch https://github.com/maruos/android_kernel_msm/commit/86406af61755852d74d23b051d4327565528a506
+
+Related threads:
+* https://groups.google.com/d/msg/maru-os-dev/-K_lysxngD4/1qtkeMgYCwAJ
+* https://groups.google.com/d/msg/maru-os-dev/3KxiW2ZVlQU/8X7fyd5HBgAJ
+
+### No desktop output on HDMI screen with arm64 devices (https://github.com/maruos/blueprints/issues/5)
+
+If porting to an arm64 device, note that mclient (graphics bridge for the desktop) will crash. This is because mclient is only packaged as an armhf 32-bit binary and it has issues dealing with a 64-bit mflinger.
+
+Please track the above issue to know when this is fixed.
+
+**Workaround**: use a 32-bit mflinger for now
+
+Related threads:
+* https://groups.google.com/d/msg/maru-os-dev/-K_lysxngD4/FERf_ZGjCwAJ
