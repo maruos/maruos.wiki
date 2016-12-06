@@ -24,6 +24,10 @@ Related threads:
 * https://groups.google.com/d/msg/maru-os-dev/-K_lysxngD4/1qtkeMgYCwAJ
 * https://groups.google.com/d/msg/maru-os-dev/3KxiW2ZVlQU/8X7fyd5HBgAJ
 
+More info:
+* https://github.com/docker/docker/issues/5899
+* https://github.com/sequenceiq/docker-pam
+
 ### No desktop output on HDMI screen with arm64 devices (https://github.com/maruos/blueprints/issues/5)
 
 If porting to an arm64 device, note that mclient (graphics bridge for the desktop) will crash. This is because mclient is only packaged as an armhf 32-bit binary and it has issues dealing with a 64-bit mflinger.
