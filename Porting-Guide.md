@@ -28,17 +28,6 @@ More info:
 * https://github.com/docker/docker/issues/5899
 * https://github.com/sequenceiq/docker-pam
 
-### No desktop output on HDMI screen with arm64 devices (https://github.com/maruos/blueprints/issues/5)
-
-If porting to an arm64 device, note that mclient (graphics bridge for the desktop) will crash. This is because mclient is only packaged as an armhf 32-bit binary and it has issues dealing with a 64-bit mflinger.
-
-Please track the above issue to know when this is fixed.
-
-**Workaround**: use a 32-bit mflinger for now
-
-Related threads:
-* https://groups.google.com/d/msg/maru-os-dev/-K_lysxngD4/FERf_ZGjCwAJ
-
 ### Issues building platform_external_lxc on arm64
 
 master fails to build on arm64 devices.
@@ -47,3 +36,14 @@ master fails to build on arm64 devices.
 
 Related threads:
 * https://groups.google.com/d/msg/maru-os-dev/3KxiW2ZVlQU/8Am-1wmoBQAJ
+
+### No desktop output on HDMI screen with arm64 devices (https://github.com/maruos/blueprints/issues/5)
+
+If porting to an arm64 device and you are using the prebuilt armhf desktop container image, note that mclient (graphics bridge for the desktop) will crash. This is because mclient is only packaged as an armhf 32-bit binary and it has issues dealing with a 64-bit mflinger.
+
+**Fix**: Please build an arm64 desktop container with the master branch of https://github.com/maruos/blueprints and use that for your builds:
+
+    $ ./build.sh -n jessie -- -a arm64
+
+Related threads:
+* https://groups.google.com/d/msg/maru-os-dev/-K_lysxngD4/FERf_ZGjCwAJ
