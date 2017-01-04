@@ -2,6 +2,10 @@
 
 Maru is firmware for your device, so yes, it will replace your existing Android OS. It’s a bit more complicated to install than an app. Your device will need to factory reset so please back-up any personal data beforehand!
 
+#### How do I install Maru OS on my device?
+
+Read the [Installation Guide](https://github.com/maruos/maruos/wiki/Installation-Guide) and you'll be up and running in no time!
+
 #### Which devices are officially supported?
 
 Only the Nexus 5 at the moment. Both D820 and D821 models with 16GB or 32GB storage are supported.
