@@ -1,16 +1,53 @@
-Interesting in porting Maru OS to a new device? This guide will help walk you through the basic flow.
+Interesting in porting Maru OS to a new device? This guide will help walk you through the process.
 
-**This is a work in progress!**
+## Overview
 
-## First Steps
+At a high-level, your porting flow will look like this:
 
-* Read the [[Developer-Guide]] to get familiar with the build process.
-* Announce your desired port on @chevdroid's [device port thread](https://groups.google.com/forum/#!topic/maru-os-dev/YufKu3w2xkQ). Make sure to check if anyone else has already signed up for your device so you can share knowledge and work together. @chevdroid will add you to the list with your device so everyone knows who's working on what.
-* Create a porting thread for your device where you can ask questions during the porting process and share knowledge. Here are some example threads:
+0. Announce your desired port on @chevdroid's [device port thread](https://groups.google.com/forum/#!topic/maru-os-dev/YufKu3w2xkQ)
+0. Create a porting thread for your device where you can ask questions during the porting process and share knowledge. Here are some example threads:
   * [Nexus 7](https://groups.google.com/forum/#!topic/maru-os-dev/zdT_qHydRXA)
   * [LG G4 (H815)](https://groups.google.com/forum/#!topic/maru-os-dev/-K_lysxngD4%5B126-150%5D)
   * [Nexus 6P](https://groups.google.com/forum/#!topic/maru-os-dev/3KxiW2ZVlQU)
-  * [Xperia Z3 Compact](https://groups.google.com/forum/#!topic/maru-os-dev/tjJvMHP-_OI)
+0. Hack on your port, ask questions, share your builds for others to test, etc. on your thread until it's pretty stable
+0. Submit your port to The Maru OS Project and fix any issues found during review
+0. Celebrate when your device port rolls out with the latest official builds!
+
+## How do I get started on a port?
+
+Adding a device port to Maru OS is nearly the same as adding a port to the Android Open Source Project (AOSP). You will need to provide three new repositories for your device:
+
+0. `device_<vendor>_<codename>`: your device-specific configuration
+0. `device_<vendor>_<codename>_kernel`: kernel source for your device
+0. `device_<vendor>_<codename>-kernel`: prebuilt kernel image for your device
+
+Create these repos on your personal GitHub account with the prefix `maruos_`. This way it's obvious that these repos are intended to be part of the Maru OS Project, and others can easily find your repos if they'd like to collaborate. During your early bringup phase, you can hack on your device port and push up to these repos to share your work.
+
+Once your port is stable and is ready to be submitted, a maruos org member will re-create them under the official maruos org and you can submit your work as a PR.
+
+Now, let's take a closer look at these three.
+
+### `device_<vendor>_<codename>`
+
+Example: https://github.com/pdsouza/maruos_device_lge_bullhead
+
+This is the hardware-specific configuration for your device. Ideally, your device vendor has an open-source repository that you can use as a starting point, like with the Nexus devices. If not, you'll have to use a similar device repo and tweak things to make it work.
+
+**Customizations needed:** You will need to create a new product configuration and lunch option for your device called `maru_<codename>` that will make your device "maru-aware". See this [patch](https://github.com/pdsouza/maruos_device_lge_bullhead/commit/2613975125ed1d49801cb2ecb16a7f7a13ab7e12) that adds the `maru_bullhead` product for bullhead (Nexus 5X) as an example.
+
+### `device_<vendor>_<codename>_kernel`
+
+Example: https://github.com/pdsouza/maruos_device_lge_bullhead_kernel
+
+This is the actual Linux kernel source for your device. The kernel source is under the GPL license, so your device vendor should make it available somewhere on their website.
+
+**Customizations needed:** You will need to create a new defconfig that enables some kernel options that Maru OS requires. See this [patch](https://github.com/pdsouza/maruos_device_lge_bullhead_kernel/commit/fb7b9c700f3af0eb304ba0417eb6327c20bd4ea7) for bullhead as an example. Read [[Kernel]] for more details.
+
+### `device_<vendor>_<codename>-kernel`
+
+Example: https://github.com/pdsouza/maruos_device_lge_bullhead-kernel
+
+This is just the prebuilt kernel image binary that you get when you build `device_<vendor>_<codename>_kernel`.
 
 ## Known Porting Issues
 
