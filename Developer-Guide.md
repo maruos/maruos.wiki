@@ -1,5 +1,23 @@
 Interested in building Maru OS yourself or contributing to the project? This guide will walk you through setting up a development environment, building your very own Maru OS image, and installing it on your device!
 
+## Project Structure
+
+Maru follows a very similar project structure to AOSP. There are lots of different git repositories that are part of Maru, all of which are managed by Repo and the main manifest. Repo syncs all of these different repositories to your workspace and lets you easily work with them.
+
+### Naming
+
+* Simply-named repositories like [mflinger](https://github.com/maruos/mflinger) or [blueprints](https://github.com/maruos/blueprints) are specific to Maru and will end up under your workspace's `vendor/maruos/` folder
+* Multi-word repositories fit into the AOSP workspace structure and list the project's directory path in your workspace, e.g. [platform_external_lxc](https://github.com/maruos/platform_external_lxc) is placed under external/lxc in your workspace ("platform" is added just to keep it consistent with AOSP's naming)
+* Upstream AOSP forks are prefixed by `android_`
+* Device-specific repositories are prefixed by `device_`
+* Upstream projects will have the `platform_external_` prefix to match how AOSP manages upstream projects
+
+### Branching
+
+The main branch is `master`. All development enters the project on the `master` branch.
+
+*Note: The kernel repositories are an exception to this. They currently use a similar branch name to the upstream AOSP kernel branch.*
+
 ## Setting up Your Environment
 
 There are two ways to get your dev environment up and running.
