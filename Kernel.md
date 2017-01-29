@@ -60,6 +60,9 @@ CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
 CONFIG_NAMESPACES=y
 CONFIG_SYSVIPC=y
 ```
+
+One important note on `CONFIG_NAMESPACES`: If you set `CONFIG_NAMESPACES=y` in your defconfig, it usually selects all the necessary namespace options (`CONFIG_PID_NS`, `CONFIG_UTS_NS`, etc.) *unless* there is a line in your defconfig like `# CONFIG_PID_NS is not set`. If your stock defconfig includes these lines, make sure to delete them or those options will be disabled in your kernel even if you correctly have `CONFIG_NAMESPACES=y`!
+
 *Tip: Some device kernels fail to compile with CONFIG_USER_NS=y, which is selected by default by CONFIG_NAMESPACES=y. This is optional for Maru OS, so you can disable it (add a line `# CONFIG_USER_NS is not set` in your defconfig) if it's causing build errors.*
 
 Since Maru has already been ported to hammerhead, this config has already been created for you. Just tell the kernel's make system to use `maru-hammerhead_defconfig`:
