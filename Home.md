@@ -6,6 +6,7 @@
 * Read the [[Installation-Guide]]
 * Learn about [[Upgrading]]
 * Learn how to send [[Bug-Reports]]
+* Learn about our policy for [security updates](https://github.com/maruos/maruos/wiki/Security)
 
 ## Development
 
