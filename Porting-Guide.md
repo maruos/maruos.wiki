@@ -66,15 +66,6 @@ More info:
 * https://github.com/docker/docker/issues/5899
 * https://github.com/sequenceiq/docker-pam
 
-### Issues building platform_external_lxc on arm64
-
-master fails to build on arm64 devices.
-
-**Workaround**: use branch [arm64-workaround](https://github.com/maruos/platform_external_lxc/tree/arm64-workaround) and do an explicit `mmma external/lxc && make snod` to build
-
-Related threads:
-* https://groups.google.com/d/msg/maru-os-dev/3KxiW2ZVlQU/8Am-1wmoBQAJ
-
 ### No desktop output on HDMI screen with arm64 devices (https://github.com/maruos/blueprints/issues/5)
 
 If porting to an arm64 device and you are using the prebuilt armhf desktop container image, note that mclient (graphics bridge for the desktop) will crash. This is because mclient is only packaged as an armhf 32-bit binary and it has issues dealing with a 64-bit mflinger.
