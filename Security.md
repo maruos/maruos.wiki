@@ -16,16 +16,14 @@ Maru OS pulls these security patches from upstream according to the following po
 
 **For devices that still receive official security updates**, Maru OS will merge in all security updates.
 
-**For devices that have had their official security update periods expire**, Maru OS will still merge in the latest platform patches as usual, provided they have been made available upstream for branches that still support the device. Trivial kernel patches may still be updated, but cannot be guaranteed due to potential backporting issues. And of course, closed-source blobs cannot be updated unless the vendor makes them available...which is almost certainly not the case for devices out of their support period.
+**For devices that have had their official security update periods expire**, Maru OS will still merge in the latest platform patches as usual since these are device-independent, provided they have been made available upstream for Android versions that still support the device. Kernel patches cannot be merged since upstream will not backport patches for the device anymore. And of course, closed-source blobs cannot be updated unless the vendor makes them available...which is almost certainly not the case for devices out of their support period.
 
 Here's a summary table:
 
 | Device | Last Official Security Update | Receives platform patches? | Receives kernel patches? | Receives blob updates? |
 | --- | --- | --- | --- | --- |
-| Nexus 7 (2013) | [August 5, 2016](https://android.googlesource.com/platform/build/+/android-6.0.1_r59/core/version_defaults.mk#106) | YES | NO* | NO |
-| Nexus 5 | [October 5, 2016](https://android.googlesource.com/platform/build/+/android-6.0.1_r77/core/version_defaults.mk#108) | YES | NO* | NO |
-
-\* Possibly for trivial patches that can be easily backported, but no guarantees.
+| Nexus 7 (2013) | [August 5, 2016](https://android.googlesource.com/platform/build/+/android-6.0.1_r59/core/version_defaults.mk#106) | YES | NO | NO |
+| Nexus 5 | [October 5, 2016](https://android.googlesource.com/platform/build/+/android-6.0.1_r77/core/version_defaults.mk#108) | YES | NO | NO |
 
 ### Checking your device's patch level
 
