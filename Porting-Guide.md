@@ -50,6 +50,19 @@ Example: https://github.com/pdsouza/maruos_device_lge_bullhead-kernel
 
 This is just the prebuilt kernel image binary that you get when you build `device_<vendor>_<codename>_kernel`.
 
+## How do I get my port accepted as an official device?
+
+Before your port can be accepted as an official device, it must be tested by at least a few people and confirmed to work pretty well. "Works pretty well" means that all the hardware (graphics, audio, cellular, wifi, etc.) works and that Maru Desktop works. Your porting thread is a good place to share your builds and get feedback.
+
+Once you're confident your port works well, and you can commit to being a device maintainer, you can kick off the process to get your port included in Maru OS:
+
+0. Get in touch with one of the maruos members on the forums or our gitter who can help guide you through the process
+0. Once we check out your thread and confirm that it works well, we'll re-create your device repos on the org
+0. Send over your work via a PR to the freshly created device repos on maruos, and work with us to fix any issues found in your PR (all commits signed off as per contribution guidelines, etc.)
+0. We'll merge your PR and give you write access to these repos
+0. Send us a PR to add the new device repos to the Maru OS manifest
+
+
 ## Known Porting Issues
 
 ### Container login failures
