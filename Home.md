@@ -1,4 +1,4 @@
-# Welcome to the Maru OS Wiki!
+Welcome to the Maru OS Wiki!
 
 ## Getting Started
 
