@@ -77,8 +77,6 @@ Cons: Terminal commands and manual steps
 
 Prerequisites: `adb` binary in your PATH and [[TWRP installed|TWRP]]
 
-[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-update-hammerhead-cec8597d.zip)
-
 First, download the latest [Maru update zip](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-update-hammerhead-cec8597d.zip) and push it to your device's sdcard:
 
 Open up a terminal (Linux or Mac) or Command Prompt (Windows) and run the following:
