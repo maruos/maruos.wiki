@@ -26,6 +26,8 @@ Cons: You need to do manual back-ups of your important data. You can't keep comp
 
 ### Mac
 
+[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-mac-9ff6dbe1.zip)
+
 Navigate to the unzipped installer folder, right-click (Control + click) "install",
 and select Open.
 
@@ -36,11 +38,15 @@ more details. We promise we're not malware :)*
 
 ### Linux
 
+[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-linux-64fe8f83.zip)
+
 Open a terminal, cd to the unzipped installer, and run the `install.sh` script with:
 
     $ ./install.sh
 
 ### Windows
+
+[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-windows-6773e9ba.zip)
 
 First, install the Google USB Driver to communicate with Nexus devices:
 
@@ -71,7 +77,9 @@ Cons: Terminal commands and manual steps
 
 Prerequisites: `adb` binary in your PATH and [[TWRP installed|TWRP]]
 
-First, push the Maru update zip to your device's sdcard:
+[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-update-hammerhead-cec8597d.zip)
+
+First, download the latest [Maru update zip](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-update-hammerhead-cec8597d.zip) and push it to your device's sdcard:
 
 Open up a terminal (Linux or Mac) or Command Prompt (Windows) and run the following:
 
