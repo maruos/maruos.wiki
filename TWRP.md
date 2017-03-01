@@ -4,9 +4,9 @@
 
 There are many ways to install TWRP, but here's one that works well.
 
-1.  Download TWRP (we have tested v3.0.0.0) for your device, here's the link for hammerhead:
+1.  Download TWRP for your device, here's a link where you can search for your device:
 
-    https://dl.twrp.me/hammerhead/
+    https://twrp.me/Devices/
 
 2.  Connect your device to your computer, [[enable USB debugging|USB-Debugging]],
     and follow the instructions below:
