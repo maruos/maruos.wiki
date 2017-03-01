@@ -10,7 +10,9 @@ If you use a custom recovery that supports backups like TWRP, make sure to take 
 
 **Ensure you use the correct installer for your device!**
 
-Right now, Maru only offers builds for the Nexus 5 (codename: hammerhead). Please do not try to run the hammerhead installers on other devices!
+Please double-check that the codename in the installer zip matches your device's
+codename. For example, `maru-v0.3-installer-hammerhead-windows-6773e9ba.zip` is
+only for hammerhead (Nexus 5).
 
 **DISCLAIMER**: The Maru OS Project authors will not be held responsible for any loss of data or damage to your device. Keep in mind that installing aftermarket firmware may void your device's warranty.
 
