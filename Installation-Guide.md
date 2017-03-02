@@ -8,15 +8,19 @@ You can back up important stuff like photos/videos/text messages/call logs somew
 
 If you use a custom recovery that supports backups like TWRP, make sure to take a complete device backup before installing Maru using the update zip.
 
-**Ensure you use the correct installer for your device!**
+**Ensure you use the correct build for your device!**
 
-Please double-check that the codename in the installer zip matches your device's
+Please double-check that the codename in the zip you downloaded matches your device's
 codename. For example, `maru-v0.3-installer-hammerhead-windows-6773e9ba.zip` is
 only for hammerhead (Nexus 5).
 
 **DISCLAIMER**: The Maru OS Project authors will not be held responsible for any loss of data or damage to your device. Keep in mind that installing aftermarket firmware may void your device's warranty.
 
 ## Option 1: Easy installers
+
+| Device | Windows | Linux | Mac |
+| ------ | ------- | ----- | --- |
+| Nexus 5 (hammerhead) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-windows-6773e9ba.zip) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-linux-64fe8f83.zip) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-mac-9ff6dbe1.zip) |
 
 The easy installers are a great choice if you aren’t familiar with custom ROMs and just want Maru on your device without having to go through the hassle of installing a custom recovery. The installers also come with a quick uninstall script so you can get back to a stock system in no time. Basically, if you don't know much about installing custom software on your phone and want something really easy, use this approach!
 
@@ -28,8 +32,6 @@ Cons: You need to do manual back-ups of your important data. You can't keep comp
 
 ### Mac
 
-[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-mac-9ff6dbe1.zip)
-
 Navigate to the unzipped installer folder, right-click (Control + click) "install",
 and select Open.
 
@@ -40,15 +42,11 @@ more details. We promise we're not malware :)*
 
 ### Linux
 
-[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-linux-64fe8f83.zip)
-
 Open a terminal, cd to the unzipped installer, and run the `install.sh` script with:
 
     $ ./install.sh
 
 ### Windows
-
-[Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-windows-6773e9ba.zip)
 
 First, install the Google USB Driver to communicate with Nexus devices:
 
@@ -79,7 +77,7 @@ Cons: Terminal commands and manual steps
 
 Prerequisites: `adb` binary in your PATH and [[TWRP installed|TWRP]]
 
-First, download the latest [Maru update zip](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-update-hammerhead-cec8597d.zip) and push it to your device's sdcard:
+First, download the [latest update zip](http://maruos.com/#/downloads) for your device (it will look like `maru-v0.x-update-<device>-<sha1>.zip`) and push it to your device's sdcard:
 
 Open up a terminal (Linux or Mac) or Command Prompt (Windows) and run the following:
 
