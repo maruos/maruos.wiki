@@ -170,14 +170,12 @@ Connect your device to your machine over USB, and reboot your device into the bo
 
 ### Flashing with Docker
 
-If you are using Docker, there is a limitation with USB access within the container, so you'll need to flash your build from your real host. 
+You will need to give your container USB access by bind mounting `/dev/bus/usb`:
 
-The easiest way to do that is to set the `ANDROID_PRODUCT_OUT` environment variable to the host path of your $WORKSPACE's product out directory (you mounted your workspace as a volume right?) and then run the flashing commands above from your host. Here's an example for hammerhead:
-
-    $ adb reboot bootloader
-    $ ANDROID_PRODUCT_OUT=~/path/to/$WORKSPACE/out/target/product/hammerhead fastboot -w flashall
-
-*Tip: Since you are running these commands outside your dev container, you will need to install `adb` and `fastboot` on your host. You can quickly install these on Ubuntu/Debian with `sudo apt-get install android-tools-adb android-tools-fastboot`.*
+    $ docker run --privileged -it \
+        -v /dev/bus/usb:/dev/bus/usb \
+        -v ~/path/to/$WORKSPACE:/var/maru \
+        pdsouza/maruos-devbox
 
 ## References / Further Reading
 * [AOSP build docs](https://source.android.com/source/requirements.html)
