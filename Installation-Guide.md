@@ -18,9 +18,7 @@ only for hammerhead (Nexus 5).
 
 ## Option 1: Easy installers
 
-| Device | Windows | Linux | Mac |
-| ------ | ------- | ----- | --- |
-| Nexus 5 (hammerhead) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-windows-6773e9ba.zip) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-linux-64fe8f83.zip) | [Download](https://github.com/maruos/maruos/releases/download/v0.3/maru-v0.3-installer-hammerhead-mac-9ff6dbe1.zip) |
+*See [latest release](https://github.com/maruos/maruos/releases) for downloads. Each installer download is tagged with the device and operating system it's meant for, e.g. `maru-v0.4-installer-hammerhead-windows-0db8cdcb.zip` is the v0.4 installer for hammerhead on windows.*
 
 The easy installers are a great choice if you aren’t familiar with custom ROMs and just want Maru on your device without having to go through the hassle of installing a custom recovery. The installers also come with a quick uninstall script so you can get back to a stock system in no time. Basically, if you don't know much about installing custom software on your phone and want something really easy, use this approach!
 
@@ -69,6 +67,8 @@ installs the driver a second time after your device boots into recovery mode.*
 
 ## Option 2: Update zip
 
+*See [latest release](https://github.com/maruos/maruos/releases) for downloads. Each update zip is tagged with the device it is meant for, e.g. `maru-v0.4-update-hammerhead-dd793179.zip` is the v0.4 update zip for hammerhead.*
+
 The update zip lets you flash Maru with a custom recovery just like any other Android ROM. That means you can keep custom recovery back-ups and use Maru as a secondary in MultiROM!
 
 Pros: Keep your backups, works with TWRP and MultiROM
@@ -77,7 +77,7 @@ Cons: Terminal commands and manual steps
 
 Prerequisites: `adb` binary in your PATH and [[TWRP installed|TWRP]]
 
-First, download the [latest update zip](http://maruos.com/#/downloads) for your device (it will look like `maru-v0.x-update-<device>-<sha1>.zip`) and push it to your device's sdcard:
+First, download the latest update zip for your device (it will look like `maru-v0.x-update-<device>-<sha1>.zip`) and push it to your device's sdcard:
 
 Open up a terminal (Linux or Mac) or Command Prompt (Windows) and run the following:
 
