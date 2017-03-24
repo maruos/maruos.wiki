@@ -18,7 +18,7 @@ only for hammerhead (Nexus 5).
 
 ## Option 1: Easy installers
 
-*See [latest release](https://github.com/maruos/maruos/releases) for downloads. Each installer download is tagged with the device and operating system it's meant for, e.g. `maru-v0.4-installer-hammerhead-windows-0db8cdcb.zip` is the v0.4 installer for hammerhead on windows.*
+*See [latest release](https://github.com/maruos/maruos/releases) for downloads. Each installer zip is tagged with the device and operating system it's meant for, e.g. `maru-v0.4-installer-hammerhead-windows-0db8cdcb.zip` is the v0.4 installer for hammerhead on windows.*
 
 The easy installers are a great choice if you aren’t familiar with custom ROMs and just want Maru on your device without having to go through the hassle of installing a custom recovery. The installers also come with a quick uninstall script so you can get back to a stock system in no time. Basically, if you don't know much about installing custom software on your phone and want something really easy, use this approach!
 
