@@ -8,7 +8,12 @@ Read the [Installation Guide](https://github.com/maruos/maruos/wiki/Installation
 
 #### Which devices are officially supported?
 
-Only the Nexus 5 at the moment. Both D820 and D821 models with 16GB or 32GB storage are supported.
+* Nexus 5 (hammerhead)
+* Nexus 7 2013 Wi-Fi (flo)
+
+All storage sizes and models for each device listed above are supported unless explicitly stated otherwise.
+
+We also have early alpha/beta community builds that are looking for testers, head over to our [device port thread](https://groups.google.com/d/msg/maru-os-dev/YufKu3w2xkQ/9qPEp9EiAQAJ) to check their status.
 
 #### Do you plan to support any other devices?
 
@@ -47,10 +52,6 @@ Please note that the set of default apps may change for new versions of Maru OS.
 #### How much extra space will Maru use on my device relative to standard Android?
 
 Maru uses about 2GB more space than stock AOSP out of the box. However, this number is likely smaller if measured relative to your device's factory image (typically filled with pre-installed apps) since Maru ships only the bare minimum set of Android apps.
-
-#### I encrypted my device and now Maru Desktop fails to start! What's going on?
-
-There is a known issue ([#17](https://github.com/maruos/maruos/issues/17)) with starting up Maru Desktop while encryption is enabled. Please disable encryption if you would like to still use desktop mode until this is fixed.
 
 #### What is Maru Desktop based on?
 
