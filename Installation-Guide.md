@@ -1,6 +1,6 @@
 ### Warning
 
-Before deciding to install the Maru beta on your device, please be aware of the following:
+Before deciding to install Maru OS on your device, please be aware of the following:
 
 **Installing Maru will wipe all of your personal data so please back up anything important!**
 
