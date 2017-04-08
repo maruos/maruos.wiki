@@ -3,7 +3,8 @@ Welcome to the Maru OS Wiki!
 ## Getting Started
 
 * Check out the [[FAQ]]
-* Read the [[Installation-Guide]]
+* Get Maru on your device with the [[Installation-Guide]]
+* Make the most of Maru with these handy [[Tips]] from our community
 * Learn about [[Upgrading]]
 * Learn how to send [[Bug-Reports]]
 * Learn about our policy for [security updates](https://github.com/maruos/maruos/wiki/Security)
