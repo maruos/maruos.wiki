@@ -39,7 +39,11 @@ Any Android-compatible bluetooth keyboard or mouse should work with Maru, but yo
 
 #### My cursor seems to be lagging on Maru Desktop?
 
-The very first time you pair up a bluetooth mouse you may see the cursor start to lag. Just toggle Bluetooth off and on again in your device's Settings app to restore smooth cursor movement (you only have to do this the very first time you pair a new mouse). This issue appears to plague most Nexus devices. 
+The very first time you pair up a bluetooth mouse you may see the cursor start to lag. Just toggle Bluetooth off and on again in your device's Settings app to restore smooth cursor movement (you only have to do this the very first time you pair a new mouse). This issue appears to plague most Nexus devices.
+
+#### Can I use Maru Desktop without an HDMI monitor around?
+
+Maru Desktop has SSH enabled by default so you can easily access your desktop with any other computer on your local network, including your Maru OS device itself from the Android side! You can also set up VNC to access the desktop graphically. See [[Tips]] for more details.
 
 #### Which apps are included in Maru OS out of the box?
 
