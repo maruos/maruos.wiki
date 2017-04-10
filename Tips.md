@@ -24,7 +24,7 @@ Thanks @curiousercreative for the original tip!
 
 If you want a fresh Desktop, you don't have to reinstall Maru.
 
-This method requires USB Debugging with su added. This should work from most Debian based distros.
+This method requires USB Debugging with su added. I don't know if would work from a nonDebian based system.
 
      git clone https://github.com/maruos/blueprints
      cd blueprints
@@ -40,7 +40,7 @@ This method requires USB Debugging with su added. This should work from most Deb
      tar xf /sdcard/m.tar
      rm /sdcard/m.tar
 
-You could also get the rootfs from within one of the maru release zips instead of building it, which would presumably would work from a wider range of operating systems.
+You could also get the rootfs from within one of the Maru release zips instead of building it.
 
 
 
