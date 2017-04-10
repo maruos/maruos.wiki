@@ -28,7 +28,7 @@ This method requires USB Debugging with su added. This should work from most Deb
 
      git clone https://github.com/maruos/blueprints
      cd blueprints
-     # if build fails, it probably just needs dependent packages, eg. sudo apt-get install lxc
+     # if build fails, look at output for missing packages. e.g. lxc package is required.
      sudo ./build.sh        
      sudo tar xzf out/maru-*-rootfs-*.tar.gz # no gunzip in android :(
      tar cf m.tar rootfs
