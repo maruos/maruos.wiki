@@ -31,7 +31,8 @@ This method requires USB Debugging with su added. I don't know if would work fro
      # if build fails, look at output for missing packages. e.g. lxc package is required.
      sudo ./build.sh        
      sudo tar xzf out/maru-*-rootfs-*.tar.gz # no gunzip in android :(
-     tar cf m.tar rootfs
+     sudo tar cf m.tar rootfs
+     sudo rm -rf rootfs
      adb push m.tar /sdcard/
      adb shell
      su
