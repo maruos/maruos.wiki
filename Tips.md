@@ -24,7 +24,7 @@ Thanks @curiousercreative for the original tip!
 
 If you want a fresh Desktop, you don't have to reinstall Maru.
 
-This method requires USB Debugging with su added. I don't know if would work from a nonDebian based system.
+This method requires USB Debugging with su added. I don't know if would work from a non-Debian based system.
 
      git clone https://github.com/maruos/blueprints
      cd blueprints
