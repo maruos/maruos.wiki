@@ -19,3 +19,28 @@ Thanks @curiousercreative for the original tip!
 1. In a VNC client (could be your phone) connect to the phone's IP address with the password supplied.
 
 Thanks @curiousercreative for the original tip!
+
+### Build and replace Maru's Debian installation
+
+If you want a fresh Desktop, you don't have to reinstall Maru.
+
+This method requires USB Debugging with su added. This should work from most Debian based distros.
+
+     git clone https://github.com/maruos/blueprints
+     cd blueprints
+     # if build fails, it probably just needs dependent packages, eg. sudo apt-get install lxc
+     sudo ./build.sh        
+     sudo tar xzf out/maru-*-rootfs-*.tar.gz # no gunzip in android :(
+     tar cf m.tar rootfs
+     adb push m.tar /sdcard/
+     adb shell
+     su
+     cd /data/maru/containers/jessie
+     rm -rf rootfs
+     tar xf /sdcard/m.tar
+     rm /sdcard/m.tar
+
+You could also get the rootfs from within one of the maru release zips instead of building it, which would presumably would work from a wider range of operating systems.
+
+
+
