@@ -63,7 +63,7 @@ Debian 8 Jessie and Xfce.
 
 #### What is the default sudo password in Maru Desktop?
 
-maru
+"maru" is the default sudo password. When installing debian packages, you may need to enter "root" as a password.
 
 #### Is Maru open source?
 
