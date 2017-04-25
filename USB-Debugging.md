@@ -1,6 +1,6 @@
 USB debugging allows your device to communicate with another device over USB. It's a very important step for installing new software on your device, so you'll see instructions to "enable USB debugging" quite often!
 
-# Enabling USB Debugging
+## Enabling USB Debugging
 
 1. Go to the Settings app and scroll down to the System section
     
