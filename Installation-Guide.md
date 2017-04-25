@@ -20,17 +20,21 @@ only for hammerhead (Nexus 5).
 
 The easy installers are a great choice if you aren’t familiar with custom ROMs and just want Maru on your device without having to go through the hassle of installing a custom recovery. The installers also come with a quick uninstall script so you can get back to a stock system in no time. Basically, if you don't know much about installing custom software on your phone and want something really easy, use this approach!
 
-Pros: All you need to do is run a script and follow along. The installer is capable of unlocking your bootloader and flashing Maru in a few steps.
+Pros: All you need to do is run a script and follow along. The installer includes `adb` and `fastboot` tools and is capable of unlocking your bootloader and flashing Maru in a few steps.
 
 Cons: You need to do manual back-ups of your important data. You can't keep complete backups if you use a custom recovery like TWRP.
 
 **WARNING**: Installing Maru will wipe all of your personal data so please back up anything important first!
 
-0. Download the latest installer zip for your device and OS from the [latest release](https://github.com/maruos/maruos/releases). Each installer zip is tagged with the device and OS it's meant for, e.g. `maru-v0.4-installer-hammerhead-windows-0db8cdcb.zip` is the v0.4 installer for hammerhead on windows.
+0. Download the latest installer zip for your device and OS from the [latest release](https://github.com/maruos/maruos/releases) to your computer. Each installer zip is tagged with the device and OS it's meant for, e.g. `maru-v0.4-installer-hammerhead-windows-0db8cdcb.zip` is the v0.4 installer for hammerhead on windows.
 
-0. Extract the installer zip
+0. Extract the installer zip to a convenient location (e.g. Downloads directory).
 
-0. Run the installer script by referring to the instructions below for your OS
+0. Connect your device to your computer using a USB cable.
+
+0. Run the installer script by referring to the instructions below for your OS.
+
+0. Wait a few minutes for the installer to complete. The installer will print out each step it goes through to install Maru OS on your device. It will also guide you through fixing common issues such as [[enabling USB Debugging|USB-Debugging]], so just follow along. If the installation was successful, your phone will reboot and you should see a new boot splash screen with the Maru logo to indicate your first boot into Maru OS!
 
 ### Mac
 
@@ -44,9 +48,11 @@ more details. We promise we're not malware :)*
 
 ### Linux
 
-Open a terminal, cd to the unzipped installer, and run the `install.sh` script with:
+0. Open a terminal.
 
-    $ ./install.sh
+0. Change directory to the unzipped installer (e.g. `cd Downloads/maru-v0.4-installer-hammerhead-linux-6b1b3aeb`).
+
+0. Run the installation script by typing `./install.sh` into the terminal.
 
 ### Windows
 
@@ -68,6 +74,8 @@ Then navigate to the unzipped installer folder and double-click "install".
 You may need to select the driver for your device multiple times before
 Windows finally installs it correctly. You may also need to wait while Windows
 installs the driver a second time after your device boots into recovery mode.*
+
+
 
 ## Option 2: Update zip
 
