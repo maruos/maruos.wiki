@@ -6,10 +6,10 @@ At a high-level, your porting flow will look like this:
 
 0. Announce your desired port on @chevdroid's [device port thread](https://groups.google.com/forum/#!topic/maru-os-dev/YufKu3w2xkQ)
 0. Create a porting thread for your device where you can ask questions during the porting process and share knowledge. Here are some example threads:
-  * [Nexus 7](https://groups.google.com/forum/#!topic/maru-os-dev/zdT_qHydRXA)
-  * [LG G4 (H815)](https://groups.google.com/forum/#!topic/maru-os-dev/-K_lysxngD4%5B126-150%5D)
-  * [Nexus 6P](https://groups.google.com/forum/#!topic/maru-os-dev/3KxiW2ZVlQU)
-  * [Nexus 5X](https://groups.google.com/forum/#!topic/maru-os-dev/U9EpPQ0SFb0)
+   * [Nexus 7](https://groups.google.com/forum/#!topic/maru-os-dev/zdT_qHydRXA)
+   * [LG G4 (H815)](https://groups.google.com/forum/#!topic/maru-os-dev/-K_lysxngD4%5B126-150%5D)
+   * [Nexus 6P](https://groups.google.com/forum/#!topic/maru-os-dev/3KxiW2ZVlQU)
+   * [Nexus 5X](https://groups.google.com/forum/#!topic/maru-os-dev/U9EpPQ0SFb0)
 0. Hack on your port, ask questions, share your builds for others to test, etc. on your thread until it's pretty stable
 0. Submit your port to The Maru OS Project and fix any issues found during review
 0. Celebrate when your device port rolls out with the latest official builds!
