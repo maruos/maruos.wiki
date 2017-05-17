@@ -8,6 +8,8 @@ Here are some tips from our users for making the most of your Maru OS experience
 
 *Note that you can simply connect to `localhost` if you are connecting to your desktop from the Android side of the device you are running Maru on--an SSH app like JuiceSSH works quite well.*
 
+It is HIGHLY recommended that you change the default password as soon as you log in for security reasons. This can easily be done by typing `passwd maru` and following the prompts.
+
 More info: [#22](https://github.com/maruos/maruos/issues/22)
 
 Thanks @curiousercreative for the original tip!
