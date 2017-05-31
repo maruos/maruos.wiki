@@ -1,6 +1,12 @@
 Here are some tips from our users for making the most of your Maru OS experience.
 
+### Start your desktop in the background
+
+By default, Maru will only spin up your desktop when you connect to an HDMI display. If you don't have a display around and still want to start your desktop (for remote access via SSH / VNC in the tips below for example), just navigate to Settings > Desktop > Dashboard and switch the toggle to "On".
+
 ### Access your desktop with SSH
+
+*Make sure your desktop is running first! See above tip.*
 
 1. Determine your phone's IP address. Settings > About Phone > Status > IP address. On my local network, my phone's IP address is `10.0.0.10`.
 1. In an ssh client on the same network (could be your phone) `ssh maru@10.0.0.10` and enter `maru` as the password.
@@ -15,6 +21,8 @@ More info: [#22](https://github.com/maruos/maruos/issues/22)
 Thanks @curiousercreative for the original tip!
 
 ### Access your desktop with VNC
+
+*Make sure your desktop is running first! See above tip.*
 
 1. Install a VNC server: `sudo apt-get install x11vnc`
 1. Run the server and protect it with a password that you supply: `x11vnc -forever -display :0 -usepw`
