@@ -4,6 +4,24 @@ Here are some tips from our users for making the most of your Maru OS experience
 
 By default, Maru will only spin up your desktop when you connect to an HDMI display. If you don't have a display around and still want to start your desktop (for remote access via SSH / VNC in the tips below for example), just navigate to Settings > Desktop > Dashboard and switch the toggle to "On".
 
+### Change the default desktop account password
+
+If you are using Maru Desktop graphically with an HDMI display and BT keyboard/mouse or over VNC:
+
+1. Open up a Terminal (Applications Menu > Terminal Emulator)
+2. Type `passwd maru`
+3. Follow the instructions to set your new password*
+
+Otherwise, if you are using Maru Desktop via ssh:
+
+1. ssh into the default `maru` account (`ssh maru@<your-ip-address>`)
+2. Type `passwd`
+3. Follow the instructions to set your new password*
+
+Please remember to use a strong password!
+
+**If you are prompted for the current password before setting your new password, the default password is "maru".*
+
 ### Access your desktop with SSH
 
 *Make sure your desktop is running first! See above tip.*
@@ -52,6 +70,5 @@ This method requires USB Debugging with su added. I don't know if would work fro
      rm /sdcard/m.tar
 
 You could also get the rootfs from within one of the Maru release zips instead of building it.
-
 
 
