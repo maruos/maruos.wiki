@@ -43,7 +43,7 @@ The very first time you pair up a bluetooth mouse you may see the cursor start t
 
 #### Can I use Maru Desktop without an HDMI monitor around?
 
-Maru Desktop has SSH enabled by default so you can easily access your desktop with any other computer on your local network, including your Maru OS device itself from the Android side! You can also set up VNC to access the desktop graphically. See [[Tips]] for more details.
+You can enable SSH on Maru Desktop so you can easily access your desktop with any other computer on your local network, including your Maru OS device itself from the Android side! You can also set up VNC to access the desktop graphically. See [[Tips]] for more details.
 
 #### Which apps are included in Maru OS out of the box?
 
