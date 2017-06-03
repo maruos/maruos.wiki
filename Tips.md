@@ -24,19 +24,24 @@ Please remember to use a strong password!
 
 ### Access your desktop with SSH
 
-*Make sure your desktop is running first! See above tip.*
+SSH is disabled on Maru Desktop for security reasons, so you will need to first connect your device to an external display and pair up a BT keyboard and mouse to access the desktop and enable SSH for future access.
+
+1. Before enabling SSH for the first time, please change the default password on the default maru account. This can easily be done by opening up a Terminal, typing `passwd maru`, and following the prompts.
+
+1. Once you have set a strong password on the default account, open up a Terminal and enable sshd with:
+    ```
+    $ sudo systemctl enable ssh
+    $ sudo systemctl start ssh
+    ```
+   Now SSH services will automatically start when you spin up Maru Desktop so you won't need to repeat this step next time.
 
 1. Determine your phone's IP address. Settings > About Phone > Status > IP address. On my local network, my phone's IP address is `10.0.0.10`.
-1. In an ssh client on the same network (could be your phone) `ssh maru@10.0.0.10` and enter `maru` as the password.
+
+1. In an SSH client on the same network (could be your phone) `ssh maru@10.0.0.10` and enter the password you set earlier.
+
 1. If prompted to trust the certificate provided, enter `y`
 
 *Note that you can simply connect to `localhost` if you are connecting to your desktop from the Android side of the device you are running Maru on--an SSH app like JuiceSSH works quite well.*
-
-It is HIGHLY recommended that you change the default password as soon as you log in for security reasons. This can easily be done by typing `passwd maru` and following the prompts.
-
-More info: [#22](https://github.com/maruos/maruos/issues/22)
-
-Thanks @curiousercreative for the original tip!
 
 ### Access your desktop with VNC
 
