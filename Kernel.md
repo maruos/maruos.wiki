@@ -2,7 +2,7 @@ The kernel is the lowest-level software service running on a standard computing 
 
 Maru's kernel is *almost* the same as a stock device kernel. The difference is in the kernel configuration file.
 
-## Kernel Building
+## Kernel Building :fire:
 
 Let's take the Nexus 5 (hammerhead) as an illuminating example of how to build a kernel for Maru.
 
@@ -40,7 +40,7 @@ And let the kernel make system know you want to use that specific toolchain:
 
     $ export CROSS_COMPILE=arm-eabi-
 
-### Select your hardware architecture
+### Select your hardware architecture :+1:
 
 Next, let the kernel know which architecture you plan to build. This is "arm" for hammerhead (and most other mobile devices):
 
@@ -53,7 +53,7 @@ Ok, here is where things get different from the standard AOSP kernel build.
 Maru relies on the Linux kernel's cgroup and namespace support for providing clean isolation via containers. You need to enable the following minimum options in your device's defconfig, in addition to the standard AOSP ones, to get Maru to fully work:
 
 ```
-CONFIG_CGROUP_DEVICE=y
+CONFIG_CGROUP_DEVICE=y :apple:
 CONFIG_CPUSETS=y
 CONFIG_DEVTMPFS=y
 CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
