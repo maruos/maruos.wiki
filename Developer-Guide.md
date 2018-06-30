@@ -14,9 +14,16 @@ Maru follows a very similar project structure to AOSP. There are lots of differe
 
 ### Branching
 
-The main branch is `master`. All development enters the project on the `master` branch.
+Maru maintains several branches that correspond to Android versions.
 
-*Note: The kernel repositories are an exception to this. They currently use a similar branch name to the upstream AOSP kernel branch.*
+The branches that we actively develop are:
+
+| Branch    | Base        |
+| --------- | ----------- |
+| `master`  | AOSP 6.0.x |
+| `cm-14.1` | LineageOS 14.1 (AOSP 7.1.x) |
+
+*Note: Some of the kernel repositories are an exception to this--they use a similar branch name to the upstream AOSP kernel branch.*
 
 ## Setting up Your Environment
 
