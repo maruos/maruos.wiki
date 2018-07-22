@@ -20,8 +20,9 @@ The branches that we actively develop are:
 
 | Branch    | Base        |
 | --------- | ----------- |
-| `master`  | AOSP 6.0.x |
-| `cm-14.1` | LineageOS 14.1 (AOSP 7.1.x) |
+| `master`  | AOSP 6.0 |
+| `cm-14.1` | LineageOS 14.1 (AOSP 7.1) |
+| `maru-0.6` | LineageOS 15.1 (AOSP 8.1) |
 
 *Note: Some of the kernel repositories are an exception to this--they use a similar branch name to the upstream AOSP kernel branch.*
 
