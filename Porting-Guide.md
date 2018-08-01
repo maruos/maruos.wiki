@@ -20,13 +20,12 @@ Adding a device port to Maru OS is nearly the same as adding a port to the Andro
 
 0. `device_<vendor>_<codename>`: your device-specific configuration
 0. `device_<vendor>_<codename>_kernel`: kernel source for your device
-0. `device_<vendor>_<codename>-kernel`: prebuilt kernel image for your device
 
-Create these repos on your personal GitHub account with the prefix `maruos_`. This way it's obvious that these repos are intended to be part of the Maru OS Project, and others can easily find your repos if they'd like to collaborate. During your early bringup phase, you can hack on your device port and push up to these repos to share your work.
+Create these repos on your personal GitHub account. During your early bringup phase, you can hack on your device port and push up to these repos to share your work.
 
 Once your port is stable and is ready to be submitted, a maruos org member will re-create them under the official maruos org and you can submit your work as a PR.
 
-Now, let's take a closer look at these three.
+Now, let's take a closer look at these.
 
 ### `device_<vendor>_<codename>`
 
@@ -43,12 +42,6 @@ Example: https://github.com/pdsouza/maruos_device_lge_bullhead_kernel
 This is the actual Linux kernel source for your device. The kernel source is under the GPL license, so your device vendor should make it available somewhere on their website.
 
 **Customizations needed:** You will need to create a new defconfig that enables some kernel options that Maru OS requires. See this [patch](https://github.com/pdsouza/maruos_device_lge_bullhead_kernel/commit/fb7b9c700f3af0eb304ba0417eb6327c20bd4ea7) for bullhead as an example. Read [[Kernel]] for more details.
-
-### `device_<vendor>_<codename>-kernel`
-
-Example: https://github.com/pdsouza/maruos_device_lge_bullhead-kernel
-
-This is just the prebuilt kernel image binary that you get when you build `device_<vendor>_<codename>_kernel`.
 
 ## How do I get my port accepted as an official device?
 
