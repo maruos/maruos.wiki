@@ -16,7 +16,7 @@ At a high-level, your porting flow will look like this:
 
 ## How do I get started on a port?
 
-Adding a device port to Maru OS is nearly the same as adding a port to the Android Open Source Project (AOSP). You will need to provide three new repositories for your device:
+Adding a device port to Maru OS is nearly the same as adding a port to the Android Open Source Project (AOSP). You will typically need to provide two new repositories for your device:
 
 0. `device_<vendor>_<codename>`: your device-specific configuration
 0. `device_<vendor>_<codename>_kernel`: kernel source for your device
