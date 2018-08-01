@@ -18,8 +18,8 @@ At a high-level, your porting flow will look like this:
 
 Adding a device port to Maru OS is nearly the same as adding a port to the Android Open Source Project (AOSP). You will typically need to provide two new repositories for your device:
 
-0. `device_<vendor>_<codename>`: your device-specific configuration
-0. `device_<codename>_kernel`: kernel source for your device
+0. `android_device_<vendor>_<codename>`: your device-specific configuration
+0. `android_kernel_<codename>`: kernel source for your device
 
 Create these repos on your personal GitHub account. During your early bringup phase, you can hack on your device port and push up to these repos to share your work.
 
@@ -27,7 +27,7 @@ Once your port is stable and is ready to be submitted, a maruos org member will 
 
 Now, let's take a closer look at these.
 
-### `device_<vendor>_<codename>`
+### `android_device_<vendor>_<codename>`
 
 Example: https://github.com/maruos/android_device_lge_bullhead
 
@@ -35,7 +35,7 @@ This is the hardware-specific configuration for your device. Ideally, your devic
 
 **Customizations needed:** You will need to create a new product configuration and lunch option for your device called `maru_<codename>` that will make your device "maru-aware". See this [patch](https://github.com/maruos/android_device_lge_bullhead/commit/d6792569a47e1c30b517a944c0dfae58e3aa9547) that adds the `maru_bullhead` product for bullhead (Nexus 5X) as an example.
 
-### `device_<codename>_kernel`
+### `android_kernel_<codename>`
 
 Example: https://github.com/maruos/android_kernel_bullhead
 
