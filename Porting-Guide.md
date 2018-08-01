@@ -19,7 +19,7 @@ At a high-level, your porting flow will look like this:
 Adding a device port to Maru OS is nearly the same as adding a port to the Android Open Source Project (AOSP). You will typically need to provide two new repositories for your device:
 
 0. `device_<vendor>_<codename>`: your device-specific configuration
-0. `device_<vendor>_<codename>_kernel`: kernel source for your device
+0. `device_<codename>_kernel`: kernel source for your device
 
 Create these repos on your personal GitHub account. During your early bringup phase, you can hack on your device port and push up to these repos to share your work.
 
@@ -29,19 +29,19 @@ Now, let's take a closer look at these.
 
 ### `device_<vendor>_<codename>`
 
-Example: https://github.com/pdsouza/maruos_device_lge_bullhead
+Example: https://github.com/maruos/android_device_lge_bullhead
 
 This is the hardware-specific configuration for your device. Ideally, your device vendor has an open-source repository that you can use as a starting point, like with the Nexus devices. If not, you'll have to use a similar device repo and tweak things to make it work.
 
-**Customizations needed:** You will need to create a new product configuration and lunch option for your device called `maru_<codename>` that will make your device "maru-aware". See this [patch](https://github.com/pdsouza/maruos_device_lge_bullhead/commit/2613975125ed1d49801cb2ecb16a7f7a13ab7e12) that adds the `maru_bullhead` product for bullhead (Nexus 5X) as an example.
+**Customizations needed:** You will need to create a new product configuration and lunch option for your device called `maru_<codename>` that will make your device "maru-aware". See this [patch](https://github.com/maruos/android_device_lge_bullhead/commit/d6792569a47e1c30b517a944c0dfae58e3aa9547) that adds the `maru_bullhead` product for bullhead (Nexus 5X) as an example.
 
-### `device_<vendor>_<codename>_kernel`
+### `device_<codename>_kernel`
 
-Example: https://github.com/pdsouza/maruos_device_lge_bullhead_kernel
+Example: https://github.com/maruos/android_kernel_bullhead
 
 This is the actual Linux kernel source for your device. The kernel source is under the GPL license, so your device vendor should make it available somewhere on their website.
 
-**Customizations needed:** You will need to create a new defconfig that enables some kernel options that Maru OS requires. See this [patch](https://github.com/pdsouza/maruos_device_lge_bullhead_kernel/commit/fb7b9c700f3af0eb304ba0417eb6327c20bd4ea7) for bullhead as an example. Read [[Kernel]] for more details.
+**Customizations needed:** You will need to create a new defconfig that enables some kernel options that Maru OS requires. See this [patch](https://github.com/maruos/android_kernel_bullhead/commit/a414e3e60199b01e569531af14a9845df3a0f66a) for bullhead as an example. Read [[Kernel]] for more details.
 
 ## How do I get my port accepted as an official device?
 
