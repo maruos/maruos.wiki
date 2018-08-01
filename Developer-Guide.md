@@ -36,9 +36,9 @@ It is highly recommended to use [Docker](https://github.com/docker/docker) for M
 
 First, install Docker on your machine via the [official instructions](https://docs.docker.com/engine/installation/linux/).
 
-Then just pull down the developer image:
+Then just pull down the developer image for the branch you want to build, e.g. `maru-0.6`:
 
-    $ docker pull pdsouza/maruos-devbox
+    $ docker pull pdsouza/maruos-devbox:maru-0.6
 
 To run the image and enter the default "dev" account:
 
@@ -58,7 +58,7 @@ This will mount the host workspace into `/var/maru`, but you can specify any pat
 
 If you'd rather not use docker, you can still set up your environment the old-school way. 
 
-Just take a look at the latest [Dockerfile](https://github.com/pdsouza/maruos-docker/blob/master/Dockerfile) that defines the official image and install these packages manually. 
+Just take a look at the [Dockerfile](https://github.com/pdsouza/maruos-docker/blob/maru-0.6/Dockerfile) for the branch you would like to build and install these packages manually. 
 
 *Tip: In-house builds of Maru OS use 64-bit Ubuntu 14.04, but most modern 64-bit Linux distributions should work. If you aren't using Ubuntu, you may need to find the corresponding packages for your distribution.*
 
