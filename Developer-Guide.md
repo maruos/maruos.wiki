@@ -46,7 +46,7 @@ To run the image and enter the default "dev" account:
 
 *Tip: The default "dev" user has password-less access to sudo.*
 
-One more thing: it's a good idea to use a [data volume](https://docs.docker.com/engine/tutorials/dockervolumes/) to mount a host directory that you will use as your main workspace. This will let you persist your workspace even if you end up deleting your container, as well as share the workspace between other containers.
+One more thing: it's a good idea to use a [data volume](https://docs.docker.com/storage/volumes/) to mount a host directory that you will use as your main workspace. This will let you persist your workspace even if you end up deleting your container, as well as share the workspace between other containers.
 
 To mount your host workspace directory $WORKSPACE into the container, use the `-v` flag:
 
