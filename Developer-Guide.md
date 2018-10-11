@@ -60,7 +60,7 @@ If you'd rather not use docker, you can still set up your environment the old-sc
 
 Just take a look at the [Dockerfile](https://github.com/pdsouza/maruos-docker/blob/maru-0.6/Dockerfile) for the branch you would like to build and install these packages manually. 
 
-*Tip: In-house builds of Maru OS use 64-bit Ubuntu 14.04, but most modern 64-bit Linux distributions should work. If you aren't using Ubuntu, you may need to find the corresponding packages for your distribution.*
+*Tip: In-house builds of Maru OS use 64-bit Debian 9 Stretch, but most modern 64-bit Linux distributions should work. If you aren't using Debian, you may need to find the corresponding packages for your distribution.*
 
 ### Configure USB access
 
