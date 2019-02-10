@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This wiki will be deprecated in favor of a new documentation website built from https://github.com/maruos/maruos/tree/master/docs. If you would like to contribute to the wiki, please send a PR instead!**
+
 Welcome to the Maru OS Wiki!
 
 ## Getting Started
