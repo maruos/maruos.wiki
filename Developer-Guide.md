@@ -113,7 +113,7 @@ Maru OS hooks into the AOSP build system for the majority of the build process.
 The one exception to the AOSP build system is the build process for the desktop image.
 
     $ cd vendor/maruos/blueprints
-    $ ./build.sh -b debian -n jessie
+    $ ./build.sh -b debian -n stretch-container -- -r stretch -a arm64 --minimal
 
 *Tip: You may need to run the last `./build.sh` script with sudo if you are using docker.*
 
