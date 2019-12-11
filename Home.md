@@ -1,4 +1,4 @@
-### DEPRECATION NOTICE: This wiki has been deprecated. You can find the new documentation [here](https://maruos.com/docs/).
+### DEPRECATION NOTICE: This wiki has been deprecated. You can find the new documentation [here](https://maruos.com/docs/). If you would like to make a change to the new docs, please send a PR to this repository for the [docs](https://github.com/maruos/maruos/tree/master/docs) folder.
 
 Welcome to the Maru OS Wiki!
 
